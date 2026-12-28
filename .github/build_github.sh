@@ -41,7 +41,7 @@ mv ./tmp/SideStoreSupport.framework Payload/LiveContainer.app/Frameworks
 
 # download SideStore
 cd tmp
-wget https://github.com/LiveContainer/SideStore/releases/download/nightly/SideStore.ipa
+wget https://github.com/Vastrilliant/LiveContainer/releases/download/v1/SideStore.ipa
 unzip SideStore.ipa
 cd ..
 
